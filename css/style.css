@@ -214,6 +214,12 @@ th { background-color:  #fff1b8; color: #3b2a1a; }
   background: white; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
 }
 
+main {
+  width: calc(100% - 30px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
 /* ----- Phone ----- */
 @media (max-width: 600px) {
   header h1 { font-size: 1.5rem; }
